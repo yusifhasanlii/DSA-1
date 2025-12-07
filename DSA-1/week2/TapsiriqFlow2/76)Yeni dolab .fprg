@@ -1,0 +1,37 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="Yeni dolab 76"/>
+        <attribute name="authors" value="nzrov"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2025-09-27 12:16:47 AM"/>
+        <attribute name="created" value="bnpyb3Y7TkVaRVJPRkg7MjAyNS0wOS0yNzsxMjoxMDo1MiBBTTsyNDUx"/>
+        <attribute name="edited" value="bnpyb3Y7TkVaRVJPRkg7MjAyNS0wOS0yNzsxMjoxNjo0NyBBTTsxOzI1Njk="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="a" type="Real" array="False" size=""/>
+            <declare name="b" type="Integer" array="False" size=""/>
+            <declare name="x" type="Integer" array="False" size=""/>
+            <declare name="y" type="Integer" array="False" size=""/>
+            <declare name="z" type="Integer" array="False" size=""/>
+            <declare name="possible" type="Integer" array="False" size=""/>
+            <input variable="a"/>
+            <input variable="b"/>
+            <input variable="x"/>
+            <input variable="y"/>
+            <input variable="z"/>
+            <assign variable="possible" expression="0"/>
+            <if expression="( (x &lt;= a and y &lt;= b) or (x &lt;= b and y &lt;= a) ) or&#13;&#10;( (x &lt;= a and z &lt;= b) or (x &lt;= b and z &lt;= a) ) or&#13;&#10;( (y &lt;= a and z &lt;= b) or (y &lt;= b and z &lt;= a) )">
+                <then>
+                    <assign variable="possible" expression="1"/>
+                </then>
+                <else>
+                    <assign variable="possible" expression="0"/>
+                </else>
+            </if>
+            <output expression="possible" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

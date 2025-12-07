@@ -1,0 +1,25 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="Anfisan&#305;n yeni yem&#601;yi - 2"/>
+        <attribute name="authors" value="hesen"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2025-09-27 12:15:37 AM"/>
+        <attribute name="created" value="aGVzZW47WVVTS0FTOzIwMjUtMDktMjc7MTI6MTI6MTEgQU07MjI3NQ=="/>
+        <attribute name="edited" value="aGVzZW47WVVTS0FTOzIwMjUtMDktMjc7MTI6MTU6MzcgQU07MTsyMzk0"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="a" type="Integer" array="False" size=""/>
+            <declare name="b" type="Integer" array="False" size=""/>
+            <declare name="c" type="Integer" array="False" size=""/>
+            <declare name="minKesik" type="Integer" array="False" size=""/>
+            <input variable="a"/>
+            <input variable="b"/>
+            <input variable="c"/>
+            <assign variable="minKesik" expression="a * b * c - 1"/>
+            <output expression="minKesik" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="T&#601;mir 500"/>
+        <attribute name="authors" value="nzrov"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2025-09-27 12:48:42 AM"/>
+        <attribute name="created" value="bnpyb3Y7TkVaRVJPRkg7MjAyNS0wOS0yNzsxMjozNTo0NiBBTTsyNDYx"/>
+        <attribute name="edited" value="bnpyb3Y7TkVaRVJPRkg7MjAyNS0wOS0yNzsxMjo0MjozMyBBTTsyO256cm92O05FWkVST0ZIOzIwMjUtMDktMjc7MTI6MjE6MjIgQU07NTA3Mw=="/>
+        <attribute name="edited" value="bnpyb3Y7TkVaRVJPRkg7MjAyNS0wOS0yNzsxMjo0ODo0MiBBTTsxOzI1Njk="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="t, l, w, h, S, bank, i" type="Integer" array="False" size=""/>
+            <input variable="t"/>
+            <for variable="i" start="1" end="t" direction="inc" step="1">
+                <input variable="l"/>
+                <input variable="w"/>
+                <input variable="h"/>
+                <assign variable="S" expression="2 * h * (l + w)"/>
+                <assign variable="bank" expression="(S + 15) / 16"/>
+            </for>
+            <output expression="bank" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

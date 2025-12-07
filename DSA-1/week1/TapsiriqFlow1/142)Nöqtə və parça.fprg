@@ -1,0 +1,40 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="N&#246;qt&#601; v&#601; par&#231;a 142"/>
+        <attribute name="authors" value="nzrov"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2025-09-27 12:31:12 AM"/>
+        <attribute name="created" value="bnpyb3Y7TkVaRVJPRkg7MjAyNS0wOS0yNzsxMjoyMToyMiBBTTsyNDUw"/>
+        <attribute name="edited" value="bnpyb3Y7TkVaRVJPRkg7MjAyNS0wOS0yNzsxMjozMToxMiBBTTsxOzI1NTg="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="xa" type="Integer" array="False" size=""/>
+            <declare name="ya" type="Integer" array="False" size=""/>
+            <declare name="cross" type="Integer" array="False" size=""/>
+            <declare name="result" type="Integer" array="False" size=""/>
+            <declare name="xb" type="Integer" array="False" size=""/>
+            <declare name="yb" type="Integer" array="False" size=""/>
+            <declare name="xc" type="Integer" array="False" size=""/>
+            <declare name="yc" type="Integer" array="False" size=""/>
+            <input variable="xa"/>
+            <input variable="xb"/>
+            <input variable="xc"/>
+            <input variable="ya"/>
+            <input variable="yb"/>
+            <input variable="yc"/>
+            <assign variable="cross" expression="(xb - xa)*(yc - ya) - (xc - xa)*(yb - ya)"/>
+            <if expression="cross = 0 AND ((xa &gt;= xb AND xa &lt;= xc) OR (xa &gt;= xc AND xa &lt;= xb)) AND ((ya &gt;= yb AND ya &lt;= yc) OR (ya &gt;= yc AND ya &lt;= yb))">
+                <then>
+                    <assign variable="result" expression="1"/>
+                </then>
+                <else>
+                    <assign variable="result" expression="0"/>
+                </else>
+            </if>
+            <output expression="result" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

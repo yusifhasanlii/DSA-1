@@ -1,0 +1,40 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="923)ilin fesilleri"/>
+        <attribute name="authors" value="hesen"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2025-10-02 09:22:24 PM"/>
+        <attribute name="created" value="aGVzZW47WVVTS0FTOzIwMjUtMTAtMDI7MDk6MTc6MDQgUE07MjI4OA=="/>
+        <attribute name="edited" value="aGVzZW47WVVTS0FTOzIwMjUtMTAtMDI7MDk6MjI6MjQgUE07MTsyMzk0"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="n" type="Integer" array="False" size=""/>
+            <input variable="n"/>
+            <if expression="n == 6 or n == 7 or n == 8">
+                <then>
+                    <output expression="&quot;Summer&quot;" newline="True"/>
+                </then>
+                <else>
+                    <if expression="n == 9 or n == 10 or n == 11">
+                        <then>
+                            <output expression="&quot;Autumn&quot;" newline="True"/>
+                        </then>
+                        <else>
+                            <if expression="n == 3 or n == 4 or n == 5">
+                                <then>
+                                    <output expression="&quot;Spring&quot;" newline="True"/>
+                                </then>
+                                <else>
+                                    <output expression="&quot;Winter&quot;" newline="True"/>
+                                </else>
+                            </if>
+                        </else>
+                    </if>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

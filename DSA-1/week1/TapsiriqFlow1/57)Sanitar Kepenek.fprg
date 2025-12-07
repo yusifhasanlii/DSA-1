@@ -1,0 +1,34 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="57 Sanitar Kepenek"/>
+        <attribute name="authors" value="nzrov"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2025-09-27 12:06:54 AM"/>
+        <attribute name="created" value="bnpyb3Y7TkVaRVJPRkg7MjAyNS0wOS0yNjsxMToyNjo0MyBQTTsyNDcx"/>
+        <attribute name="edited" value="bnpyb3Y7TkVaRVJPRkg7MjAyNS0wOS0yNzsxMjowNjo1NCBBTTsxOzI1NjY="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="x2" type="Integer" array="False" size=""/>
+            <declare name="y2" type="Integer" array="False" size=""/>
+            <declare name="z2" type="Integer" array="False" size=""/>
+            <declare name="y1" type="Integer" array="False" size=""/>
+            <declare name="x1" type="Integer" array="False" size=""/>
+            <declare name="D" type="Real" array="False" size=""/>
+            <declare name="f" type="Integer" array="False" size=""/>
+            <declare name="a" type="String" array="False" size=""/>
+            <assign variable="a" expression="&quot;Linza-qanad&#305;n optik g&#252;c&#252; D =&quot;"/>
+            <input variable="x1"/>
+            <input variable="x2"/>
+            <input variable="y1"/>
+            <input variable="y2"/>
+            <input variable="z2"/>
+            <assign variable="f" expression="((x2-x1)^2+(y2-y1)^2+z2^2)^0.5"/>
+            <assign variable="D" expression="1/f"/>
+            <output expression="a" newline="False"/>
+            <output expression="D" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

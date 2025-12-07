@@ -1,0 +1,34 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="931 Hasil"/>
+        <attribute name="authors" value="nzrov"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2025-10-02 09:51:33 PM"/>
+        <attribute name="created" value="bnpyb3Y7TkVaRVJPRkg7MjAyNS0xMC0wMjswOTozODo1MSBQTTsyNDY2"/>
+        <attribute name="edited" value="bnpyb3Y7TkVaRVJPRkg7MjAyNS0xMC0wMjswOTo1MTozMyBQTTsxOzI1Njk="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="n, a, b, c" type="Integer" array="False" size=""/>
+            <input variable="n"/>
+            <assign variable="a" expression="0"/>
+            <assign variable="b" expression="1"/>
+            <while expression="n &gt; 0">
+                <assign variable="c" expression="n%10"/>
+                <assign variable="a" expression="a+c"/>
+                <assign variable="b" expression="b*c"/>
+                <assign variable="n" expression="n/10"/>
+            </while>
+            <if expression="a==0">
+                <then>
+                    <output expression="&quot;M&#252;mk&#252;n deyil&quot;" newline="True"/>
+                </then>
+                <else>
+                    <output expression="b/a" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

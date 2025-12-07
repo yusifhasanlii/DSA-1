@@ -1,0 +1,39 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="orta eded 108"/>
+        <attribute name="authors" value="hesen"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2025-09-27 12:31:48 AM"/>
+        <attribute name="created" value="aGVzZW47WVVTS0FTOzIwMjUtMDktMjc7MTI6MjM6MzEgQU07MjI3OQ=="/>
+        <attribute name="edited" value="aGVzZW47WVVTS0FTOzIwMjUtMDktMjc7MTI6MzE6NDggQU07MTsyMzk0"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="a" type="Integer" array="False" size=""/>
+            <declare name="b" type="Integer" array="False" size=""/>
+            <declare name="c" type="Integer" array="False" size=""/>
+            <declare name="orta" type="Integer" array="False" size=""/>
+            <input variable="a"/>
+            <input variable="b"/>
+            <input variable="c"/>
+            <if expression="(a &gt; b and a &lt; c) or (a &lt; b and a &gt; c)">
+                <then>
+                    <assign variable="orta" expression="a"/>
+                </then>
+                <else>
+                    <if expression="(b &gt; a and b &lt; c) or (b &lt; a and b &gt; c)">
+                        <then>
+                            <assign variable="orta" expression="b"/>
+                        </then>
+                        <else>
+                            <assign variable="orta" expression="c"/>
+                        </else>
+                    </if>
+                </else>
+            </if>
+            <output expression="orta" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

@@ -1,0 +1,59 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="duzbucaqli ucbucaqdirmi 915"/>
+        <attribute name="authors" value="hesen"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2025-09-27 01:37:18 AM"/>
+        <attribute name="created" value="aGVzZW47WVVTS0FTOzIwMjUtMDktMjc7MDE6MjY6MzAgQU07MjI3OQ=="/>
+        <attribute name="edited" value="aGVzZW47WVVTS0FTOzIwMjUtMDktMjc7MDE6Mzc6MTggQU07MTsyMzk1"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="a" type="Integer" array="False" size=""/>
+            <declare name="b" type="Integer" array="False" size=""/>
+            <declare name="c" type="Integer" array="False" size=""/>
+            <declare name="d" type="Integer" array="False" size=""/>
+            <declare name="answer" type="String" array="False" size=""/>
+            <declare name="YES" type="String" array="False" size=""/>
+            <declare name="NO" type="String" array="False" size=""/>
+            <input variable="a"/>
+            <input variable="b"/>
+            <input variable="c"/>
+            <if expression="a&gt;b">
+                <then>
+                    <assign variable="d" expression="a"/>
+                    <assign variable="a" expression="b"/>
+                    <assign variable="b" expression="d"/>
+                </then>
+                <else/>
+            </if>
+            <if expression="b&gt;c">
+                <then>
+                    <assign variable="d" expression="b"/>
+                    <assign variable="b" expression="c"/>
+                    <assign variable="c" expression="d"/>
+                </then>
+                <else/>
+            </if>
+            <if expression="a&gt;b">
+                <then>
+                    <assign variable="d" expression="a"/>
+                    <assign variable="a" expression="b"/>
+                    <assign variable="b" expression="d"/>
+                </then>
+                <else/>
+            </if>
+            <if expression="a*a + b*b == c*c">
+                <then>
+                    <assign variable="answer" expression="&quot;YES&quot;"/>
+                </then>
+                <else>
+                    <assign variable="answer" expression="&quot;NO&quot;"/>
+                </else>
+            </if>
+            <output expression="answer" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

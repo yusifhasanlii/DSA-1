@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="932 &#220;&#231;bucaq"/>
+        <attribute name="authors" value="nzrov"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2025-10-02 10:01:11 PM"/>
+        <attribute name="created" value="bnpyb3Y7TkVaRVJPRkg7MjAyNS0xMC0wMjswOTo1MjozOCBQTTsyNDY3"/>
+        <attribute name="edited" value="bnpyb3Y7TkVaRVJPRkg7MjAyNS0xMC0wMjsxMDowMToxMSBQTTsxOzI1NTI="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="S, a, h" type="Real" array="False" size=""/>
+            <input variable="S"/>
+            <input variable="a"/>
+            <assign variable="h" expression="a * (-1) + ( (a^2 + 8 * S))^0.5  / 2"/>
+            <output expression="h" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

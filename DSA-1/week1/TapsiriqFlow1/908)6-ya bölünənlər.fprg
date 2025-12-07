@@ -1,0 +1,36 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="6-ya b&#246;l&#252;n&#601;nl&#601;r 908"/>
+        <attribute name="authors" value="hesen"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2025-09-27 01:09:46 AM"/>
+        <attribute name="created" value="aGVzZW47WVVTS0FTOzIwMjUtMDktMjc7MDE6MDU6NTYgQU07MjI4NA=="/>
+        <attribute name="edited" value="aGVzZW47WVVTS0FTOzIwMjUtMDktMjc7MDE6MDk6NDYgQU07MTsyMzk1"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="n" type="Integer" array="False" size=""/>
+            <declare name="cem" type="Integer" array="False" size=""/>
+            <declare name="say" type="Integer" array="False" size=""/>
+            <declare name="a" type="Integer" array="False" size=""/>
+            <declare name="i" type="Integer" array="False" size=""/>
+            <input variable="n"/>
+            <assign variable="cem" expression="0"/>
+            <assign variable="say" expression="0"/>
+            <for variable="i" start="0" end="n-1" direction="inc" step="1">
+                <input variable="a"/>
+                <if expression="a&gt;0 and a % 6 == 0">
+                    <then>
+                        <assign variable="cem" expression="cem + a"/>
+                        <assign variable="say" expression="say + 1"/>
+                    </then>
+                    <else/>
+                </if>
+            </for>
+            <output expression="cem" newline="True"/>
+            <output expression="say" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

@@ -1,0 +1,25 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="948 Pramida"/>
+        <attribute name="authors" value="nzrov"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2025-10-02 10:28:34 PM"/>
+        <attribute name="created" value="bnpyb3Y7TkVaRVJPRkg7MjAyNS0xMC0wMjsxMDowMToxNyBQTTsyNDUw"/>
+        <attribute name="edited" value="bnpyb3Y7TkVaRVJPRkg7MjAyNS0xMC0wMjsxMDoyODozNCBQTTsxOzI1NjY="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="d, p" type="Real" array="False" size=""/>
+            <declare name="h, S, V" type="Integer" array="False" size=""/>
+            <input variable="d"/>
+            <input variable="p"/>
+            <assign variable="S" expression="d^2 + 2*d*p"/>
+            <assign variable="h" expression="(p^2 - (d/2)^2)^0.5"/>
+            <assign variable="V" expression="(1/3) * d^2 * h"/>
+            <output expression="S" newline="True"/>
+            <output expression="V" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

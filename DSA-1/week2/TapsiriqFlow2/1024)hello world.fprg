@@ -1,0 +1,17 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="1024)hello world"/>
+        <attribute name="authors" value="hesen"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2025-10-02 11:12:21 PM"/>
+        <attribute name="created" value="aGVzZW47WVVTS0FTOzIwMjUtMTAtMDI7MTE6MTE6MTkgUE07MjI4MQ=="/>
+        <attribute name="edited" value="aGVzZW47WVVTS0FTOzIwMjUtMTAtMDI7MTE6MTI6MjEgUE07MTsyMzgz"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <output expression="&quot;Hello World!&quot;" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

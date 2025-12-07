@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="959)kenardakilarin cemi"/>
+        <attribute name="authors" value="hesen"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2025-10-02 11:02:50 PM"/>
+        <attribute name="created" value="aGVzZW47WVVTS0FTOzIwMjUtMTAtMDI7MTA6NTg6MjAgUE07MjI4Mw=="/>
+        <attribute name="edited" value="aGVzZW47WVVTS0FTOzIwMjUtMTAtMDI7MTE6MDI6NTAgUE07MTsyMzg0"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="n, a, b, result" type="Integer" array="False" size=""/>
+            <input variable="n"/>
+            <assign variable="a" expression="n%10"/>
+            <assign variable="b" expression="n / 1000"/>
+            <assign variable="result" expression="a+b"/>
+            <output expression="result" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

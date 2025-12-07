@@ -1,0 +1,25 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="&#399;m&#601;ll&#601;rin say&#305;  901"/>
+        <attribute name="authors" value="nzrov"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2025-09-27 01:10:54 AM"/>
+        <attribute name="created" value="bnpyb3Y7TkVaRVJPRkg7MjAyNS0wOS0yNzsxMjo0ODo0NSBBTTsyNDY0"/>
+        <attribute name="edited" value="bnpyb3Y7TkVaRVJPRkg7MjAyNS0wOS0yNzswMToxMDo1NCBBTTsxOzI1NTk="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="expression" type="String" array="False" size=""/>
+            <declare name="say" type="Integer" array="False" size=""/>
+            <declare name="simvol" type="Real" array="False" size=""/>
+            <input variable="expression"/>
+            <assign variable="say" expression="0"/>
+            <output expression="say" newline="True"/>
+            <while expression="simvol = &quot;+&quot; OR simvol = &quot;-&quot; OR simvol = &quot;*&quot;">
+                <assign variable="say" expression="say + 1"/>
+            </while>
+        </body>
+    </function>
+</flowgorithm>

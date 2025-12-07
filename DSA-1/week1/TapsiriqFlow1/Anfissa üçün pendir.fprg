@@ -1,0 +1,43 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="Anfissa &#252;&#231;&#252;n pendir"/>
+        <attribute name="authors" value="hesen"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2025-09-26 11:16:16 PM"/>
+        <attribute name="created" value="aGVzZW47WVVTS0FTOzIwMjUtMDktMjY7MDk6NTc6MTkgUE07MjMxMg=="/>
+        <attribute name="edited" value="aGVzZW47WVVTS0FTOzIwMjUtMDktMjY7MTE6MTY6MTYgUE07MTsyNDA1"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="a" type="Integer" array="False" size=""/>
+            <declare name="h" type="Integer" array="False" size=""/>
+            <declare name="z" type="Integer" array="False" size=""/>
+            <declare name="c" type="Real" array="False" size=""/>
+            <declare name="d" type="Real" array="False" size=""/>
+            <declare name="cavab" type="Real" array="False" size=""/>
+            <input variable="a"/>
+            <input variable="h"/>
+            <input variable="z"/>
+            <assign variable="c" expression="z*&#960;/180"/>
+            <assign variable="d" expression="sin(c)/cos(c)"/>
+            <if expression="z==90">
+                <then>
+                    <assign variable="cavab" expression="a * h * 2 ^ 0.5"/>
+                </then>
+                <else>
+                    <if expression="2 * h &lt; a * d">
+                        <then>
+                            <assign variable="cavab" expression="(a * a / 2 - (a - h * 2 ^0.5 / d) ^ 2 / 2) / cos(c)"/>
+                        </then>
+                        <else>
+                            <assign variable="cavab" expression="a * a / 2 / cos(c)"/>
+                        </else>
+                    </if>
+                </else>
+            </if>
+            <output expression="cavab" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

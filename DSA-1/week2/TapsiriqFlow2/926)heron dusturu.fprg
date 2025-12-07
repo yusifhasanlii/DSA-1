@@ -1,0 +1,28 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="926)heron dusturu"/>
+        <attribute name="authors" value="hesen"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2025-10-02 10:26:32 PM"/>
+        <attribute name="created" value="aGVzZW47WVVTS0FTOzIwMjUtMTAtMDI7MTA6MjM6MDkgUE07MjI4Mg=="/>
+        <attribute name="edited" value="aGVzZW47WVVTS0FTOzIwMjUtMTAtMDI7MTA6MjY6MzIgUE07MTsyMzg5"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="a, b, c, d, f, p1, p2, s1, s2, s" type="Real" array="False" size=""/>
+            <input variable="a"/>
+            <input variable="b"/>
+            <input variable="c"/>
+            <input variable="d"/>
+            <input variable="f"/>
+            <assign variable="p1" expression="(a+b+f)/2"/>
+            <assign variable="p2" expression="(d+c+f)/2"/>
+            <assign variable="s1" expression="(p1*(p1-a)*(p1-b)*(p1-f))^0.5"/>
+            <assign variable="s2" expression="(p2*(p2-d)*(p2-c)*(p2-f))^0.5"/>
+            <assign variable="s" expression="s1+s2"/>
+            <output expression="s" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
